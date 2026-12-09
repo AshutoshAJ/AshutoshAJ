@@ -14,6 +14,12 @@ I enjoy working on problems that do not fit neatly into one box. Backend, fronte
 - Trying to remove one unnecessary manual step every week
 - Sharing life beyond the terminal through [BTF with AJ](https://www.instagram.com/btfwithaj/)
 
+## From Mobile Apps to Trading Systems
+
+I started with Android apps and small projects built out of curiosity. At FinBox, I grew into backend and infrastructure ownership. Today, as Tech Lead at NovaEx, I work across trading products, market data, infrastructure, and engineering workflows.
+
+The scope has changed. The instinct is the same: understand the problem and make things happen. These days, that also means leading teams, removing blockers, and helping people turn their strengths into products we can ship, together and often.
+
 ## Selected Work
 
 ### NovaEx
