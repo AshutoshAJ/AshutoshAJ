@@ -195,7 +195,7 @@ The goal is not just writing code faster. It is spending more time solving the i
 
 ## Filmmaking
 
-Beyond code, I tell stories through film. [BTF with AJ](https://www.instagram.com/btfwithaj/) is where I explore filmmaking - turning ideas, everyday moments, and visual experiments into stories worth watching.
+I tell stories through film. [BTF with AJ](https://www.instagram.com/btfwithaj/) is where I turn ideas, everyday moments, and visual experiments into stories worth watching.
 
 ## Beyond Code
 
